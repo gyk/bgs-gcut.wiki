@@ -15,3 +15,10 @@ bgModel.bgStat = bgStat;
 bgModel.bgEdges = bgEdges;
 bgModel.connections = pixCon2d([bgStat.height, bgStat.width]);
 ```
+
+```Matlab
+CONFIG.addPaths();
+pred = @(p) isequal(p.Partition, 'Train') && isequal(p.Trial,'3');
+he = HEUtilities.select(pred);
+HEUtilities.extractPoses(he, 'TRAIN');
+```
