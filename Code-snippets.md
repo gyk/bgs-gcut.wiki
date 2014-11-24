@@ -18,7 +18,7 @@ bgModel.connections = pixCon2d([bgStat.height, bgStat.width]);
 
 ```Matlab
 CONFIG.addPaths();
-pred = @(p) isequal(p.Partition, 'Train') && isequal(p.Trial,'3');
-he = HEUtilities.select(pred);
-HEUtilities.extractPoses(he, 'TRAIN');
+hes = HEUtilities.select(CONFIG.REAL_TE_FILTER);
+HEUtilities.extractPoses(hes, CONFIG.REAL_TE_SUFFIX);
+vs = VideoStream('heData', hes(2));
 ```
