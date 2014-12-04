@@ -21,3 +21,35 @@ mean0 = mean_(abc)
 std0 = std_(abc)
 format short
 ```
+
+- - - -
+
+```Matlab
+for i = 1:numel(hes)
+	for c = {'C1', 'C2', 'C3'}
+		c = c{1};
+		fprintf('%i %s\n', i, c);
+		he = hes(i);
+		vs = VideoStream('heData', he, 'camera', c);
+		vs.modelBackground();
+	end
+end
+
+for cam = {'C1', 'C2', 'C3'}
+	cam = cam{1};
+	fprintf('\n=> Static background modelling from camera %s...\n', cam);
+	stBgStat = modelStaticBgStat(cam);
+	save(fullfile(CONFIG.BG_PATH, sprintf('Background_(%s).mat', cam)), ...
+		'stBgStat');
+end
+
+for cam = {'C1', 'C2', 'C3'}
+	cam = cam{1};
+	fprintf('\n=> Static background modelling from camera %s...\n', cam);
+
+	matPath = fullfile(CONFIG.BG_PATH, sprintf('Background_(%s).mat', cam));
+	load(matPath);
+	[stBgStat.height, stBgStat.width] = size(stBgStat.meanH);
+	save(matPath, 'stBgStat');
+end
+```
