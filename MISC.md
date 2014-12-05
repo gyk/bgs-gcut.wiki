@@ -53,3 +53,15 @@ for cam = {'C1', 'C2', 'C3'}
 	save(matPath, 'stBgStat');
 end
 ```
+
+	function overwriteConfig()
+		src = 'CONFIG-sample.m';
+		dst = 'CONFIG.m';
+
+		fprintf('\nCopy %s to %s?\n', src, dst);
+		resp = input('Type Yes to confirm:\n', 's');
+		if isequal(resp, 'Yes')
+			copyfile(src, dst);
+			fprintf('Copied!\n');
+		end
+	end
