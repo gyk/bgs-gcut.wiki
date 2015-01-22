@@ -190,3 +190,72 @@ Actual valid frames: [5, 1573], total = 1453/1569
 
 --------------------------------
 ```
+
+Partition (Real, Train) after 
+Commit [4da1e40](https://github.com/gyk/bgs-gcut/commit/4da1e402dc7b87e0a21b500b6f8dd7d12e62eede):
+
+```
+=> Partition: Real, Train
+Sequence (S1, Walking, 1)
+Claimed valid frames: [591, 1203], total = /613
+Actual valid frames: [591, 1203], total = 613/613
+
+Sequence (S1, Jog, 1)
+Claimed valid frames: [368, 740], total = /373
+Actual valid frames: [598, 740], total = 121/143
+
+Sequence (S1, ThrowCatch, 1)
+Claimed valid frames: [474, 945], total = /472
+Actual valid frames: [720, 936], total = 217/217
+
+Sequence (S1, Gestures, 1)
+Claimed valid frames: [396, 801], total = /406
+Actual valid frames: [396, 801], total = 406/406
+
+Sequence (S1, Box, 1)
+Claimed valid frames: [386, 789], total = /404
+Actual valid frames: [399, 789], total = 245/391
+
+Sequence (S2, Walking, 1)
+Claimed valid frames: [439, 876], total = /438
+Actual valid frames: [439, 876], total = 438/438
+
+Sequence (S2, Jog, 1)
+Claimed valid frames: [399, 795], total = /397
+Actual valid frames: [399, 795], total = 397/397
+
+Sequence (S2, ThrowCatch, 1)
+Claimed valid frames: [551, 1128], total = /578
+Actual valid frames: [554, 1128], total = 450/575
+
+Sequence (S2, Gestures, 1)
+Claimed valid frames: [501, 901], total = /401
+Actual valid frames: [513, 901], total = 266/389
+
+Sequence (S2, Box, 1)
+Claimed valid frames: [383, 734], total = /352
+Actual valid frames: [383, 734], total = 205/352
+
+Sequence (S3, Walking, 1)
+Claimed valid frames: [449, 939], total = /491
+Actual valid frames: [449, 939], total = 479/491
+
+Sequence (S3, Jog, 1)
+Claimed valid frames: [402, 842], total = /441
+Actual valid frames: [402, 842], total = 430/441
+
+Sequence (S3, ThrowCatch, 1)
+Claimed valid frames: [494, 1027], total = /534
+Actual valid frames: [0, -1], total = 0/0
+
+Sequence (S3, Gestures, 1)
+Claimed valid frames: [534, 1102], total = /569
+Actual valid frames: [573, 1102], total = 43/530
+
+Sequence (S3, Box, 1)
+Claimed valid frames: [513, 1021], total = /509
+Actual valid frames: [513, 1021], total = 421/509
+
+--------------------------------
+
+```
